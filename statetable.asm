@@ -112,7 +112,7 @@ state_indexes_100p_iceless_cham3rd:
 	{state_index_single state_100p_cham3rd_eagle}
 	{state_index_single state_100p_waterless_mandrill}
 	{state_index_single state_shared_kuwanger_2nd}
-	{state_index_revisit state_shared_penguin, state_100p_shared_penguin_revisit}
+	{state_index_revisit state_shared_penguin, state_100p_cham3rd_penguin_revisit}
 	{state_index_revisit state_100p_shared_sigma1_zero_intro, state_100p_shared_sigma1_no_intro}
 	{state_index_single state_100p_shared_sigma2}
 	{state_index_single state_100p_shared_sigma3}
@@ -319,6 +319,10 @@ state_100p_cham3rd_eagle:
 	db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$05,$00,$00,$00,$00,$00
 	db $03,$00,$01,$00,$00,$00,$00,$00,$00,$00,$DC,$00,$00,$00,$00,$00
 	db $00,$00,$00,$00,$DC,$00,$DC,$00,$DC,$0C,$14,$04,$28,$00,$00,$00
+state_100p_cham3rd_penguin_revisit:
+	db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$08,$00,$00,$00,$00,$00
+	db $02,$00,$01,$80,$00,$00,$00,$00,$00,$00,$DC,$00,$00,$00,$DC,$00
+	db $00,$00,$00,$00,$DC,$00,$DC,$00,$DC,$8E,$16,$10,$38,$00,$00,$00
 state_100p_cham3rd_mammoth:
 	db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$04,$00,$00,$00,$00,$00
 	db $03,$00,$01,$8E,$00,$00,$00,$00,$00,$00,$DC,$00,$00,$00,$00,$00
